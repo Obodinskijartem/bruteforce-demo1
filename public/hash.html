@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Генерація хешу</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">BruteForce Demo</div>
+    <nav>
+      <a href="/">Головна</a>
+      <a href="/hash.html">Генерація хешу</a>
+      <a href="/brute.html">Brute Force</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <div class="card">
+      <h1>Генерація тестового пароля</h1>
+      <p>
+        У демонстраційному режимі дозволено лише короткі паролі довжиною до 4 символів.
+      </p>
+
+      <label for="passwordInput">Тестовий пароль</label>
+      <input id="passwordInput" type="text" maxlength="4" placeholder="Наприклад: ghb2" />
+
+      <button id="hashBtn">Згенерувати SHA-256</button>
+
+      <div class="result-block">
+        <strong>Хеш:</strong>
+        <div id="hashOutput" class="mono">—</div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

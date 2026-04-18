@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brute Force Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">BruteForce Demo</div>
+    <nav>
+      <a href="/">Головна</a>
+      <a href="/hash.html">Генерація хешу</a>
+      <a href="/brute.html">Brute Force</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <section class="hero-content">
+      <h1>Навчальний веб-застосунок для моделювання атаки brute force</h1>
+      <p>
+        Даний застосунок демонструє принцип роботи перебору паролів,
+        обчислення SHA-256 хешу та залежність часу підбору від довжини пароля
+        і набору символів.
+      </p>
+      <div class="hero-buttons">
+        <a class="btn" href="/hash.html">Перейти до хешування</a>
+        <a class="btn btn-secondary" href="/brute.html">Перейти до brute force</a>
+      </div>
+    </section>
+
+    <section class="info-grid">
+      <div class="info-card">
+        <h3>Хешування</h3>
+        <p>Генерація SHA-256 хешу для тестового пароля.</p>
+      </div>
+      <div class="info-card">
+        <h3>Аналіз</h3>
+        <p>Дослідження стійкості коротких паролів до перебору.</p>
+      </div>
+      <div class="info-card">
+        <h3>Результат</h3>
+        <p>Виведення часу виконання, кількості спроб та знайденого пароля.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

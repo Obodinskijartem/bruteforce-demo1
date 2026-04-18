@@ -1,0 +1,12 @@
+{
+  "name": "bruteforce-demo",
+  "version": "1.0.0",
+  "description": "Навчальний демонстраційний застосунок для аналізу стійкості паролів",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

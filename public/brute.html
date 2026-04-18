@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brute Force</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">BruteForce Demo</div>
+    <nav>
+      <a href="/">Головна</a>
+      <a href="/hash.html">Генерація хешу</a>
+      <a href="/brute.html">Brute Force</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <div class="card">
+      <h1>Моделювання brute force</h1>
+      <p>
+        Спочатку згенеруй хеш на сторінці "Генерація хешу", після чого тут можна
+        виконати підбір пароля.
+      </p>
+
+      <label for="targetHashInput">Цільовий SHA-256 хеш</label>
+      <input id="targetHashInput" type="text" placeholder="Встав хеш або використай збережений" />
+
+      <label for="charsetSelect">Набір символів</label>
+      <select id="charsetSelect">
+        <option value="digits">Тільки цифри (0-9)</option>
+        <option value="lowercase">Тільки малі латинські літери (a-z)</option>
+        <option value="alphanumeric">Малі літери + цифри</option>
+      </select>
+
+      <label for="maxLengthInput">Максимальна довжина</label>
+      <input id="maxLengthInput" type="number" min="1" max="4" value="3" />
+
+      <button id="startBtn">Запустити моделювання</button>
+
+      <div class="status-box" id="status">Очікування запуску...</div>
+
+      <div class="result-grid">
+        <div><strong>Знайдений пароль:</strong></div>
+        <div id="foundPassword">—</div>
+
+        <div><strong>Кількість спроб:</strong></div>
+        <div id="attempts">—</div>
+
+        <div><strong>Час виконання:</strong></div>
+        <div id="elapsed">—</div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
